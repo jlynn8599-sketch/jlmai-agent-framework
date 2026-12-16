@@ -1,12 +1,13 @@
 # NVIDIA Inception Application Brief — JLMAIAGENT LLC
 
-Prepared October 18, 2026. Fill the [bracketed] items, then submit at NVIDIA's
-Inception portal once the LLC is officially formed.
+Prepared October 18, 2026. Updated December 16, 2026 with confirmed LLC filing date.
+Fill the remaining [bracketed] website item, then submit at NVIDIA's Inception portal.
 
 ## Company
 - **Legal name:** JLMAIAGENT LLC
 - **Formation:** Articles of Organization filed with the South Carolina
-  Secretary of State on [date filed]; $110 filing fee.
+  Secretary of State on December 14, 2026; $110 filing fee. Filing confirmed
+  by SC Secretary of State Customer Receipt (filed successfully).
 - **Location:** York County, South Carolina 29715
 - **Website:** [add company website — required by Inception]
 - **Industry:** AI / multi-agent orchestration
@@ -15,7 +16,7 @@ Inception portal once the LLC is officially formed.
 ## Founder
 - **Name:** Jessica Lynn Moss
 - **Title:** Founder & Sole Developer
-- **Contact:** jlmaiagent@astermail.org
+- **Contact:** jessica@jlmai.org
 
 ## Product
 **JLMAI Agent Framework** — an enterprise-grade multi-agent orchestration
@@ -42,6 +43,7 @@ complex AI agent workloads.
 - Typical first response in 2–4 weeks via a partner manager
 
 ## Notes
-- Apply only after incorporation is confirmed (Inception requires it).
+- Incorporation confirmed December 14, 2026. Remaining blocker: a verified-live
+  company website (jlmai.org was still a WordPress placeholder on December 16, 2026).
 - Keep the company profile current after applying for personalized
   recommendations.
